@@ -72,7 +72,7 @@ const Footer = () => {
       <div className="container">
         <FooterGrid>
           <FooterColumn>
-            <FooterTitle>TravelEase</FooterTitle>
+            <FooterTitle>Bookora</FooterTitle>
             <p style={{ color: '#b3b3b3', marginBottom: '1rem' }}>
               Your one-stop solution for all travel and food needs. Book flights, hotels, buses, and order food with ease.
             </p>
@@ -125,7 +125,7 @@ const Footer = () => {
               City, State 12345
             </p>
             <p style={{ color: '#b3b3b3', marginBottom: '0.8rem' }}>
-              Email: info@travelease.com
+              Email: info@bookora.com
             </p>
             <p style={{ color: '#b3b3b3', marginBottom: '0.8rem' }}>
               Phone: +1 (123) 456-7890
@@ -134,7 +134,7 @@ const Footer = () => {
         </FooterGrid>
         
         <Copyright>
-          &copy; {new Date().getFullYear()} TravelEase. All rights reserved.
+          &copy; {new Date().getFullYear()} Bookora. All rights reserved.
         </Copyright>
       </div>
     </FooterContainer>

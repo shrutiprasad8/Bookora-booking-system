@@ -117,7 +117,7 @@ const Navbar = () => {
       <div className="container">
         <NavInner>
           <Logo to="/">
-            <span>TravelEase</span>
+            <span>Bookora</span>
           </Logo>
           
           <MenuButton onClick={() => setIsOpen(!isOpen)}>
